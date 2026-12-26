@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = remove ]; then
+    if [ -d /run/systemd/system ]; then
+        systemctl disable --now rampart-watch.service rampart-lists.timer rampart.service >/dev/null 2>&1 || true
+    fi
+    # takes away the Shield and the hardening; ufw and its rules stay as they are
+    /usr/libexec/rampart-helper teardown || true
+fi

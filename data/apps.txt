@@ -1,0 +1,164 @@
+# Applications and the ports they use. One per line:
+# Name | what it is | ports | optional advice
+# Ports: 80/tcp, 6000:6010/udp; without /tcp or /udp both are used.
+AdGuard Home | DNS server that blocks ads for your network | 53, 80/tcp, 443, 853/tcp, 3000/tcp
+AirPlay receiver | Shows video and sound from Apple devices | 5353/udp, 7000/tcp, 7100/tcp, 5000/tcp, 6000:6001/udp
+Android Debug Bridge | Debugging Android devices over Wi-Fi | 5555/tcp | Anyone who reaches this port can control the device.
+Ansible Semaphore | Web page for Ansible | 3000/tcp
+AnyDesk | Remote desktop | 7070/tcp, 50001:50003/udp
+Apache Kafka | Message broker | 9092/tcp
+Apache Tomcat | Java web server | 8080/tcp, 8443/tcp
+Assetto Corsa server | Racing game | 9600, 8081/tcp
+Audiobookshelf | Audiobook server | 13378/tcp
+Avahi | Finds printers and devices by name (mDNS) | 5353/udp
+BIND | DNS server | 53
+BorgWarehouse | Web page for Borg backups | 3000/tcp, 2222/tcp
+Barrier / Input Leap | One keyboard and mouse for several computers | 24800/tcp
+BitTorrent | File sharing, usual port range | 6881:6889
+Bitwarden / Vaultwarden | Password server | 80/tcp, 443/tcp
+CUPS | Shared printers | 631 | Allow it only in your local network.
+Caddy | Web server | 80/tcp, 443
+Calibre content server | E-book library | 8080/tcp
+Cassandra | Database | 9042/tcp, 7000:7001/tcp | Never open a database to the internet.
+Checkmk agent | Monitoring | 6556/tcp
+Chrome Remote Desktop | Remote desktop | 443, 3478/udp
+Chromecast | Casting from this computer | 8008:8009/tcp, 5353/udp, 32768:61000/udp
+Cockpit | Web page to manage Linux servers | 9090/tcp
+Collabora Online | Office in the browser | 9980/tcp
+Counter-Strike 2 server | Shooter | 27015, 27020/udp
+CouchDB | Database | 5984/tcp | Never open a database to the internet.
+DHCP server | Gives addresses to devices | 67/udp
+DNS over TLS | Encrypted name lookups | 853/tcp
+Deluge | BitTorrent program | 6881:6891, 58846/tcp, 8112/tcp
+Discourse | Forum | 80/tcp, 443/tcp
+Docker API (TLS) | Remote control of Docker | 2376/tcp | Only with certificates.
+Docker Registry | Container images | 5000/tcp
+Docker Swarm | Docker cluster | 2377/tcp, 7946, 4789/udp
+Dovecot | Mail server (IMAP and POP3) | 143/tcp, 993/tcp, 110/tcp, 995/tcp
+Dropbox LAN sync | Faster sync at home | 17500
+Elasticsearch | Search database | 9200/tcp, 9300/tcp | Never open a database to the internet.
+Emby | Media server | 8096/tcp, 8920/tcp, 1900/udp, 7359/udp
+FTP server | File transfer | 21/tcp, 20/tcp | Passwords travel unencrypted. SFTP is safer.
+Factorio server | Factory building game | 34197/udp
+FileBrowser | Files in the browser | 8080/tcp
+Flask | Python web development | 5000/tcp
+FreeIPA | Users and logins for a network | 80/tcp, 443/tcp, 389/tcp, 636/tcp, 88, 464, 53, 123/udp
+Frigate | Camera recorder | 5000/tcp, 8971/tcp, 8554:8555/tcp, 8555/udp
+Git server | Git's own protocol | 9418/tcp
+Gitea / Forgejo | Git server with web page | 3000/tcp, 22/tcp
+GitLab | Git server with web page | 80/tcp, 443/tcp, 22/tcp
+GlusterFS | Distributed storage | 24007:24008/tcp, 49152:49251/tcp
+Grafana | Dashboards | 3000/tcp
+GSConnect / KDE Connect | Connects your phone and computer | 1714:1764
+HAProxy | Load balancer | 80/tcp, 443/tcp
+Home Assistant | Smart home | 8123/tcp, 5353/udp
+HomeKit bridge | Apple smart home | 5353/udp, 21063:21065/tcp
+IPP printer | Printing over the network | 631/tcp
+IPsec VPN | strongSwan and others | 500/udp, 4500/udp
+IRC server | Chat | 6667/tcp, 6697/tcp
+Icecast | Internet radio | 8000/tcp
+Immich | Photo library | 2283/tcp
+InfluxDB | Database for measurements | 8086/tcp
+iSCSI target | Network disks | 3260/tcp
+Jackett | Search helper | 9117/tcp
+Jellyfin | Media server | 8096/tcp, 8920/tcp, 1900/udp, 7359/udp
+Jenkins | Build server | 8080/tcp, 50000/tcp
+Jitsi Meet | Video meetings | 80/tcp, 443/tcp, 10000/udp, 3478/udp, 5349/tcp
+Jupyter | Notebooks in the browser | 8888/tcp | A notebook can run any command. Use a password.
+Kerberos | Logins for a network | 88, 464
+Kodi | Media centre | 8080/tcp, 9090/tcp, 9777/udp
+Kubernetes control plane | Cluster | 6443/tcp, 2379:2380/tcp, 10250/tcp, 10257/tcp, 10259/tcp
+Kubernetes worker | Cluster | 10250/tcp, 10256/tcp, 30000:32767
+LDAP | Directory of users | 389, 636/tcp
+LocalSend | Sends files to devices nearby | 53317
+Logitech Media Server | Music for Squeezebox players | 9000/tcp, 3483
+MariaDB / MySQL | Database | 3306/tcp | Never open a database to the internet.
+Matrix Synapse | Chat server | 8008/tcp, 8448/tcp
+Matter | Smart home devices | 5540/udp, 5353/udp
+Mattermost | Team chat | 8065/tcp
+Memcached | Cache | 11211/tcp | Never open it to the internet.
+MikroTik Winbox | Router administration | 8291/tcp
+Minecraft server (Bedrock) | Building game | 19132:19133/udp
+Minecraft server (Java) | Building game | 25565/tcp
+Miniserve / http.server | Quick web server for files | 8000/tcp, 8080/tcp
+Miracast receiver | Shows the screen of other devices | 7236/tcp, 7250
+MongoDB | Database | 27017/tcp | Never open a database to the internet.
+Moonlight / Sunshine | Streams games to other devices | 47984/tcp, 47989:47990/tcp, 48010/tcp, 47998:48000/udp
+Mosquitto (MQTT) | Messages for smart homes | 1883/tcp, 8883/tcp
+MPD | Music player with remote control | 6600/tcp
+Mumble server | Voice chat | 64738
+NFS server | Shared folders for Linux | 2049, 111 | Allow it only in your local network.
+NTP server | Time | 123/udp
+Navidrome | Music server | 4533/tcp
+Netdata | Live system statistics | 19999/tcp
+Nextcloud | Your own cloud | 80/tcp, 443/tcp
+Nextcloud Talk (TURN) | Calls through Nextcloud | 3478
+Nginx | Web server | 80/tcp, 443
+Node.js | Web development | 3000/tcp
+OPC UA | Machines and automation | 4840/tcp
+Ollama | Language models on this computer | 11434/tcp | It has no login. Allow it only in your local network.
+Open WebUI | Chat page for language models | 3000/tcp, 8080/tcp
+OpenRGB | Lights from other computers | 6742/tcp
+OpenVPN | VPN server | 1194
+PXE boot (TFTP) | Starts computers from the network | 69/udp, 67/udp, 4011/udp
+Palworld server | Survival game | 8211/udp, 27015/udp
+Paperless-ngx | Document archive | 8000/tcp
+Pi-hole | DNS server that blocks ads | 53, 80/tcp, 443/tcp
+Plex | Media server | 32400/tcp, 1900/udp, 5353/udp, 32410/udp, 32412:32414/udp, 8324/tcp, 32469/tcp
+Podman API | Remote control of Podman | 8080/tcp | It has no login of its own.
+Portainer | Web page for Docker | 9000/tcp, 9443/tcp, 8000/tcp
+Postfix | Mail server | 25/tcp, 465/tcp, 587/tcp
+PostgreSQL | Database | 5432/tcp | Never open a database to the internet.
+Prometheus | Monitoring | 9090/tcp
+Prometheus node exporter | Monitoring | 9100/tcp
+Prosody (XMPP) | Chat server | 5222/tcp, 5269/tcp, 5280:5281/tcp
+Proxmox VE | Virtual machines | 8006/tcp, 3128/tcp, 5900:5999/tcp
+PulseAudio | Sound from other computers | 4713/tcp
+qBittorrent | BitTorrent program | 6881, 8080/tcp
+RabbitMQ | Message broker | 5672/tcp, 5671/tcp, 15672/tcp
+RTSP camera | Video streams | 554/tcp, 8554/tcp
+Raw printer (JetDirect) | Network printers | 9100/tcp
+Redis / Valkey | Database | 6379/tcp | Never open a database to the internet.
+Remote desktop (RDP) | GNOME remote desktop, xrdp, Windows | 3389 | Use a VPN instead of opening it to the internet.
+Resilio Sync | Folder sync | 3838/udp, 55555
+Rocket.Chat | Team chat | 3000/tcp
+Rust server | Survival game | 28015/udp, 28016/tcp
+rsync | File copies | 873/tcp
+RustDesk server | Remote desktop | 21115:21119/tcp, 21116/udp
+SIP | Internet calls | 5060, 5061/tcp, 10000:20000/udp
+SMTP | Receiving mail | 25/tcp
+SNMP agent | Monitoring | 161/udp | Versions 1 and 2 are not encrypted.
+SSH | Remote login, SFTP and scp | 22/tcp | Choose Limit instead of Allow to slow down attackers.
+Samba | Shared folders for Windows, Mac and Linux | 137:138/udp, 139/tcp, 445/tcp | Allow it only in your local network.
+Seafile | File sync | 8000/tcp, 8082/tcp
+Snapcast | Music in several rooms | 1704:1705/tcp, 1780/tcp
+Sonos | Speakers | 1400/tcp, 3400:3401/tcp, 1900/udp
+Spotify Connect | Controls Spotify in your network | 57621, 5353/udp
+Squid | Web proxy | 3128/tcp | Allow it only in your local network.
+Steam Remote Play | Streams games to other devices | 27031:27036/udp, 27036:27037/tcp
+Steam game server | Common ports of Source games | 27015, 27020/udp
+Syncthing | Folder sync | 22000, 21027/udp
+Syncthing web page | Settings of Syncthing | 8384/tcp | Allow it only in your local network.
+Syslog server | Collects logs | 514, 6514/tcp
+TFTP server | Simple file transfer | 69/udp | It has no login.
+Tailscale | VPN between your devices | 41641/udp
+TeamSpeak server | Voice chat | 9987/udp, 10011/tcp, 30033/tcp
+TeamViewer | Remote desktop | 5938
+Terraria server | Adventure game | 7777/tcp
+Tor relay | Helps the Tor network | 9001/tcp, 9030/tcp
+Traefik | Reverse proxy | 80/tcp, 443, 8080/tcp
+Transmission | BitTorrent program | 51413, 9091/tcp
+UPnP / DLNA | Media in your network | 1900/udp, 8200/tcp
+UniFi Network | Access points | 8443/tcp, 8080/tcp, 3478/udp, 10001/udp, 6789/tcp, 8880/tcp, 8843/tcp
+Unreal Tournament style games | Older Unreal servers | 7777:7779/udp
+Uptime Kuma | Watches websites | 3001/tcp
+VNC | Remote desktop | 5900:5903/tcp | Not encrypted. Use it through SSH or a VPN.
+Valheim server | Viking game | 2456:2458/udp
+Vite | Web development | 5173/tcp
+WebDAV | Folders over the web | 80/tcp, 443/tcp
+Webmin | Web page to manage Linux | 10000/tcp
+WireGuard | VPN server | 51820/udp
+Wyoming / voice assistants | Voice control for Home Assistant | 10200/tcp, 10300/tcp, 10400/tcp
+Zabbix agent | Monitoring | 10050/tcp
+Zabbix server | Monitoring | 10051/tcp
+ZeroTier | VPN between your devices | 9993/udp

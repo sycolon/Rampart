@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Rampart</vendor>
+  <vendor_url>https://github.com/sycolon/Rampart</vendor_url>
+  <action id="io.rampart.helper">
+    <description>Read and change the firewall</description>
+    <message>Rampart needs your password to read and change the firewall</message>
+    <message xml:lang="de">Rampart braucht Ihr Passwort, um die Firewall zu lesen und zu ändern</message>
+    <icon_name>io.rampart.Firewall</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/rampart-helper</annotate>
+  </action>
+</policyconfig>

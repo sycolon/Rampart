@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ] && [ -d /run/systemd/system ]; then
+    systemctl daemon-reload || true
+    systemctl enable rampart.service >/dev/null 2>&1 || true
+    systemctl enable --now rampart-lists.timer >/dev/null 2>&1 || true
+    systemctl enable rampart-watch.service >/dev/null 2>&1 || true
+    systemctl restart rampart-watch.service || true
+fi

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Rampart
+GenericName=Firewall
+Comment=Firewall and system protection
+Comment[de]=Firewall und Systemschutz
+Comment[ar]=جدار حماية وتأمين النظام
+Exec=rampart
+Icon=io.rampart.Firewall
+Categories=System;Security;GTK;
+Keywords=firewall;ufw;gufw;security;ports;network;Sicherheit;
+StartupNotify=true

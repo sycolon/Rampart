@@ -1,0 +1,16 @@
+[package]
+name = "rampart-tray"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Rampart's icon in the top bar and its notifications"
+
+[dependencies]
+rampart-core = { path = "../core" }
+serde_json.workspace = true
+ksni = "0.4"
+zbus = { version = "6", default-features = false, features = ["tokio", "service", "proxy"] }
+tokio = { version = "1", features = ["rt-multi-thread", "net", "time"] }
+futures-util = { version = "0.3", default-features = false }

@@ -1,0 +1,15 @@
+[Unit]
+Description=Update Rampart threat lists
+Documentation=https://github.com/sycolon/Rampart
+Wants=network-online.target
+After=network-online.target
+ConditionPathExists=/etc/rampart/config.json
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/rampart-helper daily
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=full
+ReadWritePaths=-/etc/rampart

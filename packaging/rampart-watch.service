@@ -1,0 +1,29 @@
+[Unit]
+Description=Rampart watcher (tells the top bar icon what was blocked)
+Documentation=https://github.com/sycolon/Rampart
+After=rampart.service
+
+[Service]
+ExecStart=/usr/libexec/rampart-helper watch
+Restart=on-failure
+RestartSec=5
+RuntimeDirectory=rampart
+RuntimeDirectoryMode=0755
+RuntimeDirectoryPreserve=yes
+# it only reads the kernel log and the state of the firewall
+CapabilityBoundingSet=CAP_SYSLOG CAP_NET_ADMIN CAP_NET_RAW CAP_DAC_READ_SEARCH CAP_SYS_PTRACE
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=read-only
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK AF_INET AF_INET6
+RestrictNamespaces=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+MemoryMax=64M
+
+[Install]
+WantedBy=multi-user.target

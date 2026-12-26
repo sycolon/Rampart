@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Rampart
+Comment=Icon in the top bar and notifications of the firewall
+Comment[de]=Symbol in der oberen Leiste und Benachrichtigungen der Firewall
+Comment[ar]=أيقونة الشريط العلوي وإشعارات جدار الحماية
+Exec=rampart-tray
+Icon=io.rampart.Firewall
+NoDisplay=true

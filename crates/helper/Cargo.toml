@@ -1,0 +1,18 @@
+[package]
+name = "rampart-helper"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "The part of Rampart that runs as administrator"
+
+[features]
+lab = ["rampart-core/lab"]
+
+[dependencies]
+rampart-core = { path = "../core" }
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+libc = "0.2"

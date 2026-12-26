@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload || true
+fi
+if [ "$1" = purge ]; then
+    echo "Rampart's settings and backups are still in /etc/rampart and /var/lib/rampart."
+fi

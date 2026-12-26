@@ -1,0 +1,20 @@
+[package]
+name = "rampart"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Rampart's window"
+
+[dependencies]
+rampart-core = { path = "../core" }
+adw = { package = "libadwaita", version = "0.9", features = ["v1_5"] }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_12"] }
+async-channel = "2"
+libc = "0.2"
+serde_json.workspace = true
+
+[features]
+# only for tests/shots.sh
+shots = []

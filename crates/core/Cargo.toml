@@ -1,0 +1,22 @@
+[package]
+name = "rampart-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Rules, Shield, hardening and checks shared by all parts of Rampart"
+
+[features]
+# only for tests/lab.sh: reads threat lists from a folder instead of the internet
+lab = []
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+indexmap.workspace = true
+ipnet = "2"
+libc = "0.2"
+regex-lite = "0.1"
+ureq = { version = "3", default-features = false, features = ["rustls", "gzip"] }
+wait-timeout = "0.2"
