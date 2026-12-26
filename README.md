@@ -1,4 +1,8 @@
-# Rampart
+<p align="center">
+  <img src="data/icons/hicolor/scalable/apps/io.rampart.Firewall.svg" alt="Rampart icon" width="128">
+</p>
+
+<h1 align="center">Rampart</h1>
 
 Advanced Ubuntu Linux Firewall GUI Application
 
@@ -77,7 +81,9 @@ need them any more.
 You need Rust 1.92 or newer (from [rustup.rs](https://rustup.rs)) and:
 
     sudo apt install build-essential pkg-config libgtk-4-dev libadwaita-1-dev
+    cargo update --workspace
     ./build.sh                                # creates dist/rampart_1.0.0_amd64.deb
+    sudo apt install ./dist/rampart_1.0.0_amd64.deb
 
 Tests:
 
